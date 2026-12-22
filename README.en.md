@@ -20,10 +20,10 @@ Many thanks to pepa.
 
 - Korean is shown full-width; Latin letters, spaces and other punctuation are half-width.
 - Unlike pepa's patch, voiced-line subtitles appear without a dialogue box.
-- The vertical position of the dialogue text has been changed.
+- The vertical position of 3-line dialogue has been adjusted.
 - Text has an outline for readability.
 - Some wrong speaker information has been corrected.
-- Dynamite Metal's face is shown.
+- Faces now appear in some scenes where they did not show before (including Dynamite Metal).
 - The position of the ending subtitles has been changed.
 - A version with some scenes dubbed in Korean is available (dub version: prologue and epilogue).
 - Unlike pepa's patch, there is only an uncensored version.
