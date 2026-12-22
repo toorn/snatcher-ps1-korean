@@ -1,0 +1,56 @@
+# 스내처 (PS1) 한국어 패치
+
+한국어 | [English](README.en.md)
+
+일본판 PlayStation 『스내처』(SLPS-00154)의 한국어 팬 패치입니다.
+
+## pepa 의 도구와 감사
+
+이 패치는 pepa 의 Snatcher 영문 패치 저장소 [snatcher-translated](https://github.com/pepasjc/snatcher-translated) 의
+도구로 만들었습니다(MIT 라이선스, [LICENSES/LICENSE-pepa-MIT.txt](LICENSES/LICENSE-pepa-MIT.txt)).
+디스크를 다시 짜고, 음성에 자막을 붙이고, 게임 엔진을 고치는 그 도구가 없었다면 이 한국어 패치는 나올 수 없었습니다.
+pepa 에게 깊이 감사드립니다.
+
+## 글꼴과 음성
+
+- 글꼴: 림굴모노12 (한글), 마루미냐 12 (영문·숫자), MGalmuri15 (붉은 경고문)
+- 더빙판의 한국어 음성: 일레븐랩스(ElevenLabs) 무료 플랜으로 만든 음성
+
+## 한국어 패치에서 달라진 점
+
+- 한글은 전각, 영문·빈칸·기타 구두점은 반각으로 표시합니다.
+- 음성 대사의 자막은 pepa 의 패치와 달리 대사창 없이 나옵니다.
+- 대사가 나오는 세로 위치를 바꿨습니다.
+- 글자를 읽기 쉽도록 테두리를 넣었습니다.
+- 몇몇 화자(Speaker) 정보가 잘못된 것을 고쳤습니다.
+- 다이너마이트 메탈의 얼굴이 나옵니다.
+- 엔딩 자막의 위치를 바꿨습니다.
+- 일부 장면을 한국어로 더빙한 판을 고를 수 있습니다(더빙판: 프롤로그·에필로그).
+- pepa 의 패치와 달리 무검열(uncensored) 판만 있습니다.
+- 리사 그림은 PC엔진판 그림을 썼습니다.
+
+## 패치 방법
+
+필요한 것: 일본판 `Snatcher (Japan).bin` (redump 판 BIN/CUE). 해시는 [docs/해시.md](docs/해시.md) 에 있습니다.
+
+1. [Releases](../../releases) 에서 `Snatcher-PS1-Korean-v1.0.1.zip` 을 받아 풉니다.
+2. 그 폴더에 원본 `.bin` 을 넣습니다(이름은 달라도 됩니다).
+3. 윈도우는 `apply.bat`, 리눅스·맥은 `sh apply.sh` 를 실행하고 자막판(1) 또는 더빙판(2)을 고릅니다.
+   원본과 결과의 해시를 자동으로 확인합니다.
+4. 새로 생긴 `.bin` 과 같은 이름의 `.cue` 를 에뮬레이터에서 엽니다.
+
+Delta Patcher, MultiPatch, xdelta3 로 직접 입혀도 됩니다:
+
+```
+xdelta3 -d -B 1073741824 -s "Snatcher (Japan).bin" "Snatcher (Japan) [T-Ko v1.0].xdelta" "Snatcher (Japan) [T-Ko v1.0].bin"
+```
+
+## 패치 해지
+
+패치는 원본 `.bin` 을 바꾸지 않고 새 `.bin` 을 따로 만듭니다.
+되돌리려면 새로 만든 `.bin` 을 지우고 원본을 그대로 쓰면 됩니다.
+
+## 이용 조건
+
+이 패치는 무료입니다. 판매하거나 디스크 이미지와 함께 배포하지 마세요.
+Snatcher 는 (c) Konami 입니다.
