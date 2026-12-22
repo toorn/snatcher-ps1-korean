@@ -28,6 +28,7 @@ Many thanks to pepa.
 - A version with some scenes dubbed in Korean is available (dub version: prologue and epilogue).
 - Unlike pepa's patch, there is only an uncensored version.
 - Lisa's picture uses the PC Engine version's picture.
+- Gaudi's name search takes English names, as in pepa's patch. The names to type are listed in [docs/가우디_키워드.md](docs/가우디_키워드.md) (Korean).
 
 ## How to patch
 
