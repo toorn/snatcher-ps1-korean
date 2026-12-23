@@ -36,11 +36,11 @@ pepa 에게 깊이 감사드립니다.
 |---|---|
 | ![가우디 인물 검색의 천지인 자판](docs/images/gaudi_keyboard.png) | ![나폴레옹 암호 입력](docs/images/napoleon_keyboard.png) |
 
-<!-- 플레이 영상: 깃헙 웹에서 이 파일을 편집할 때 snatcher_ko_play.mp4 를 이 줄 자리에 끌어다 놓으면 주소가 들어갑니다 -->
+<div align="center">
 
 https://github.com/user-attachments/assets/6f0baa0c-6130-4970-848c-d23b69ba46b3
 
-
+</div>
 
 ## 패치 방법
 
