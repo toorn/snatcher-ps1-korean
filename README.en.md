@@ -50,7 +50,7 @@ https://github.com/user-attachments/assets/aa92d420-cde5-4919-826d-302335f137aa
 
 You need: the Japanese `Snatcher (Japan).bin` (redump BIN/CUE). Its hashes are in [docs/해시.md](docs/해시.md).
 
-1. Download `Snatcher-PS1-Korean-v1.0.1.zip` from [Releases](../../releases) and unzip it.
+1. Download the latest `Snatcher-PS1-Korean-vXXX.zip` from [Releases](../../releases) and unzip it.
 2. Put your original `.bin` in that folder (any file name works).
 3. Run `apply.bat` on Windows, or `sh apply.sh` on Linux and macOS, and choose the subtitle version (1) or the dub version (2).
    It checks the hashes of the original and of the result automatically.
