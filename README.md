@@ -50,7 +50,7 @@ https://github.com/user-attachments/assets/6f0baa0c-6130-4970-848c-d23b69ba46b3
 
 필요한 것: 일본판 `Snatcher (Japan).bin` (redump 판 BIN/CUE). 해시는 [docs/해시.md](docs/해시.md) 에 있습니다.
 
-1. [Releases](../../releases) 에서 `Snatcher-PS1-Korean-v1.0.1.zip` 을 받아 풉니다.
+1. [Releases](../../releases) 에서 최신 `Snatcher-PS1-Korean-vXXX.zip` 을 받아 풉니다.
 2. 그 폴더에 원본 `.bin` 을 넣습니다(이름은 달라도 됩니다).
 3. 윈도우는 `apply.bat`, 리눅스·맥은 `sh apply.sh` 를 실행하고 자막판(1) 또는 더빙판(2)을 고릅니다.
    원본과 결과의 해시를 자동으로 확인합니다.
