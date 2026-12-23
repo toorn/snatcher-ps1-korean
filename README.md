@@ -38,6 +38,10 @@ pepa 에게 깊이 감사드립니다.
 
 <!-- 플레이 영상: 깃헙 웹에서 이 파일을 편집할 때 snatcher_ko_play.mp4 를 이 줄 자리에 끌어다 놓으면 주소가 들어갑니다 -->
 
+https://github.com/user-attachments/assets/6f0baa0c-6130-4970-848c-d23b69ba46b3
+
+
+
 ## 패치 방법
 
 필요한 것: 일본판 `Snatcher (Japan).bin` (redump 판 BIN/CUE). 해시는 [docs/해시.md](docs/해시.md) 에 있습니다.
