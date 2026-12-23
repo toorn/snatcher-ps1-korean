@@ -28,7 +28,15 @@ Many thanks to pepa.
 - A version with some scenes dubbed in Korean is available (dub version: prologue and epilogue).
 - Unlike pepa's patch, there is only an uncensored version.
 - Lisa's picture uses the PC Engine version's picture.
-- Gaudi's name search takes English names, as in pepa's patch. The names to type are listed in [docs/가우디_키워드.md](docs/가우디_키워드.md) (Korean).
+- Text input (Gaudi's name search, Napoleon's password, the hospital name, the chart cipher) is in Hangul, as the Japanese original takes kana: the keyboard works like the Korean phone "Cheonjiin" layout: vowels are built from ㅣ ㆍ ㅡ, a consonant key cycles on repeated presses (ㄱ→ㅋ→ㄲ), and → separates two consonants from the same key. The names to type in Gaudi are listed in [docs/가우디_키워드.md](docs/가우디_키워드.md) (Korean).
+
+## Screenshots
+
+| Gaudi's name search | Napoleon's password |
+|---|---|
+| ![Cheonjiin keyboard in Gaudi's name search](docs/images/gaudi_keyboard.png) | ![Napoleon's password input](docs/images/napoleon_keyboard.png) |
+
+<!-- Gameplay video: when editing this file on github.com, drag snatcher_ko_play.mp4 onto this line to insert its address -->
 
 ## How to patch
 
