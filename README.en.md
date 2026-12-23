@@ -42,6 +42,10 @@ https://github.com/user-attachments/assets/aa92d420-cde5-4919-826d-302335f137aa
 
 </div>
 
+## Known issues
+
+- When typing names and passwords, a syllable that is not in the game's font does not join into one letter; its jamo show separately (e.g. typing "밴" shows "배ㄴ"). The game's font has too few slots, so only the syllables used in the translated text and the answers (about 1,260) are included. Every answer and Gaudi keyword types correctly.
+
 ## How to patch
 
 You need: the Japanese `Snatcher (Japan).bin` (redump BIN/CUE). Its hashes are in [docs/해시.md](docs/해시.md).
