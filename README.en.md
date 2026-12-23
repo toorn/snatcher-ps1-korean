@@ -38,6 +38,10 @@ Many thanks to pepa.
 
 <!-- Gameplay video: when editing this file on github.com, drag snatcher_ko_play.mp4 onto this line to insert its address -->
 
+https://github.com/user-attachments/assets/aa92d420-cde5-4919-826d-302335f137aa
+
+
+
 ## How to patch
 
 You need: the Japanese `Snatcher (Japan).bin` (redump BIN/CUE). Its hashes are in [docs/해시.md](docs/해시.md).
