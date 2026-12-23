@@ -36,11 +36,11 @@ Many thanks to pepa.
 |---|---|
 | ![Cheonjiin keyboard in Gaudi's name search](docs/images/gaudi_keyboard.png) | ![Napoleon's password input](docs/images/napoleon_keyboard.png) |
 
-<!-- Gameplay video: when editing this file on github.com, drag snatcher_ko_play.mp4 onto this line to insert its address -->
+<div align="center">
 
 https://github.com/user-attachments/assets/aa92d420-cde5-4919-826d-302335f137aa
 
-
+</div>
 
 ## How to patch
 
