@@ -30,6 +30,8 @@ Many thanks to pepa.
 - Lisa's picture uses the PC Engine version's picture.
 - Text input (Gaudi's name search, Napoleon's password, the hospital name, the chart cipher) is in Hangul, as the Japanese original takes kana: the keyboard works like the Korean phone "Cheonjiin" layout: vowels are built from ㅣ ㆍ ㅡ, a consonant key cycles on repeated presses (ㄱ→ㅋ→ㄲ), and → separates two consonants from the same key. The names to type in Gaudi are listed in [docs/가우디_키워드.md](docs/가우디_키워드.md) (Korean).
 
+The purpose and implementation of each change are described in the [Korean Patch Technical Notes](docs/Korean_Patch_Technical_Notes.md), and every corrected speaker is listed in [Voice Subtitle Speaker Corrections](docs/Speaker_Corrections.md).
+
 ## Screenshots
 
 | Gaudi's name search | Napoleon's password |
